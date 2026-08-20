@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+.env
+app/rag/index_data/
+app/graph/cache_data/

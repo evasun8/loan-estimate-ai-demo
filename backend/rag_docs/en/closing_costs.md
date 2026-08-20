@@ -1,0 +1,9 @@
+# Closing Costs
+
+Closing costs are the fees and expenses, beyond the home's purchase price and down payment, that a buyer (and sometimes a seller) must pay to finalize a real estate transaction and mortgage loan. They are typically due at the closing/settlement appointment, when ownership officially transfers and the loan is finalized.
+
+Closing costs commonly include: loan origination fees (charged by the lender for processing the loan), appraisal fees (to confirm the home's market value), credit report fees, title search and title insurance (to confirm clear ownership and protect against ownership disputes), recording fees (to register the transaction with the local government), attorney or escrow/settlement fees depending on the state, and prepaid items such as the first months of property tax and homeowners insurance that fund the new escrow account. Some loans also include "points" — an optional upfront fee paid to reduce the interest rate.
+
+As a general rule of thumb, closing costs commonly range from about 2% to 5% of the loan amount, though this varies significantly by location, loan type, and lender. Buyers typically receive a formal "Loan Estimate" early in the process and a "Closing Disclosure" a few days before closing, both of which itemize the expected costs in detail — these are the authoritative documents for actual figures, not a general estimate tool like this one.
+
+In some cases, buyers can negotiate for the seller to cover part of the closing costs ("seller concessions"), or roll certain costs into the loan itself, subject to loan program rules. Because the specific fees, amounts, and negotiation options depend heavily on the individual transaction, lender, and local market, a loan officer can provide an accurate, itemized breakdown for a specific scenario.
